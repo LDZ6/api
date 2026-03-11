@@ -1,0 +1,5 @@
+// Use of this source code is governed by a MIT style
+// license that can be found in the LICENSE file.
+
+// Package v1 defines schemes used by apimachinery-apiserver.
+package v1
